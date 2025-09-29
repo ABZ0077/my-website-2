@@ -1,0 +1,54 @@
+function changeColor(newColor) {
+  const elem = document.getElementById("para");
+  if (elem) {
+    elem.style.color = newColor;
+  }
+}
+
+document.querySelectorAll("button").forEach((button) => {
+  button.addEventListener("click", (event) => {
+    const target = event.target;
+    if (target && target.textContent) {
+      changeColor(target.textContent.toLowerCase());
+    }
+  });
+});
+const articles = document.querySelectorAll(".container");
+const select = document.querySelector("select");
+
+function updateDisplay() {
+  if (select) {
+    articles.forEach((article) => {
+      // Ensure select.value is a valid display value, e.g., "block" or "none"
+      const displayValue = select.value === "show" ? "block" : "none";
+      article.style.display = displayValue;
+    });
+  }
+}
+let count = 1;
+const blueBtn = document.getElementById('blueBtn');
+if (blueBtn) {
+  blueBtn.onclick = function() {
+    const para = document.getElementById('para');
+    if (para) {
+      para.textContent = 'Du synes billedet er godt!';
+      para.style.color = 'blue';
+    }
+  };
+}
+
+const redBtn = document.getElementById('redBtn');
+if (redBtn) {
+  redBtn.onclick = function() {
+    const para = document.getElementById('para');
+    if (para) {
+      para.textContent = 'Du synes billedet er dårligt!';
+      para.style.color = 'red';
+    }
+    const heading_A = document.getElementById('heading_A');
+    if (heading_A) {
+      heading_A.textContent = `${count} clicks so far`;
+      count += 1;
+    }
+  };
+}

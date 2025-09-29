@@ -1,0 +1,78 @@
+<!-- nielsbrock.html -->
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>Niels Brock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Forside</a></li>
+      <li><a href="applab.html">AppLab Projekt</a></li>
+      <li><a href="projekter.html">IT Projekter</a></li>
+      <li><a href="om-mig.html">Om mig</a></li>
+      <li><a href="nielsbrock.html">Niels Brock</a></li>
+    </ul>
+  </nav>
+
+  <h1>Min oplevelse på Niels Brock</h1>
+  <p>Jeg går på Niels Brock, hvor jeg lærer både faglige og personlige kompetencer. 
+  IT-undervisningen har givet mig mulighed for at arbejde med programmering, 
+  webdesign og forskellige projekter. Jeg synes skolen har et godt miljø og 
+  mange spændende muligheder.</p>
+
+  <h2>Billede</h2>
+<img src="billede.jpg" alt="Billede fra Niels Brock" width="400">
+<p id="para">Blå betyder at billedet er godt, og rød betyder at billedet er dårligt.</p>
+<button id="blueBtn">Blå</button>
+<button id="redBtn">Rød</button>
+<h3 id="heading_A"></h3>
+
+<h2>Video fra Niels Brock</h2>
+<!-- Udskift src med den indlejrede YouTube-link du får fra 'Del' -> 'Indlejr' -->
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Quc066XZI4Y?si=ePgC_zjr1yeGxj1O" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<h2>Favorit billede</h2>
+<p>Click the "Try it" button to toggle between hiding and showing the picture</p>
+<button onclick="myFunction()">Try it</button>
+<div id="myDIV" style="width:500px; height:500px; background-color:lightblue;">
+  <p>Dette er mit favoritbillede.</p>
+  <img src="billede3.jpg" alt="Billede fra Niels Brock" width="400">
+</div>
+
+<footer>
+  <p>Kontakt: info@nielsbrock.dk | Telefon: +45 33 41 38 00</p>
+  <p>&copy; 2024 Niels Brock</p>
+</footer>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var blueBtn = document.getElementById('blueBtn');
+    var redBtn = document.getElementById('redBtn');
+    var para = document.getElementById('para');
+    if (blueBtn && para) {
+      blueBtn.onclick = function() {
+        para.textContent = 'Du synes billedet er godt!';
+        para.style.color = 'blue';
+      };
+    }
+    if (redBtn && para) {
+      redBtn.onclick = function() {
+        para.textContent = 'Du synes billedet er dårligt!';
+        para.style.color = 'red';
+      };
+    }
+  });
+
+  function myFunction() {
+    var x = document.getElementById('myDIV');
+    if (x.style.display === 'none') {
+      x.style.display = 'block';
+    } else {
+      x.style.display = 'none';
+    }
+  }
+</script>
+</body>
+</html>

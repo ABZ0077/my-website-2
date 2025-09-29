@@ -1,0 +1,81 @@
+<!-- om-mig.html -->
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>Om mig</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Forside</a></li>
+      <li><a href="applab.html">AppLab Projekt</a></li>
+      <li><a href="projekter.html">IT Projekter</a></li>
+      <li><a href="om-mig.html">Om mig</a></li>
+      <li><a href="nielsbrock.html">Niels Brock</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Om mig</h1>
+    <p>Mit navn er Abdullah, og jeg er studerende på Niels Brock. 
+    Jeg interesserer mig for IT, fordi jeg godt kan lide at arbejde med teknologi, 
+    udforske hvordan programmer virker, og skabe mine egne projekter.</p>
+
+    <h2>Mine IT-kompetencer</h2>
+    <ul>
+      <li>HTML og CSS til at lave hjemmesider</li>
+      <li>AppLab projekter og små spil</li>
+      <li>Visual Studio Code til kodning</li>
+      <li>Samarbejde i grupper og problemløsning</li>
+    </ul>
+
+    <h2>Mine interesser</h2>
+    <p>Udover IT kan jeg godt lide at [fx spille computerspil, lave grafik, 
+    dyrke sport eller musik]. Jeg synes teknologi er spændende, fordi det hele 
+    tiden udvikler sig, og jeg vil gerne lære mere om programmering og webdesign.</p>
+    <article class="container">
+      <span>A</span>
+      <span>B</span>
+      <span>C</span>
+    </article>
+
+    <article class="container">
+      <span>A</span>
+      <span>B</span>
+      <span>C</span>
+    </article>
+
+    <div>
+      <label for="display">Choose a display value:</label>
+      <select id="display">
+        <option value="block" selected>block</option>
+        <option value="inline">inline</option>
+        <option value="flex">flex</option>
+        <option value="grid">grid</option>
+        <option value="inline-block">inline-block</option>
+        <option value="table">table</option>
+        <option value="inline-table">inline-table</option>
+        <option value="list-item">list-item</option>
+        <option value="contents">contents</option>
+        <option value="none">none</option>
+        <option value="flow-root">flow-root</option>
+        <option value="inline-flex">inline-flex</option>
+        <!-- Remove invalid or non-standard display values -->
+      </select>
+    </div>
+  </main>
+  <script>
+    const select = document.getElementById('display');
+    document.querySelectorAll('.container span').forEach(span => {
+      span.style.display = select.value;
+    });
+    select.addEventListener('change', function() {
+      document.querySelectorAll('.container span').forEach(span => {
+        span.style.display = select.value;
+      });
+    });
+  </script>
+</body>
+</html>
